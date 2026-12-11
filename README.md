@@ -13,7 +13,6 @@ Prédire la consommation énergétique totale du campus (Wh) sur les 10 prochain
 | `lstm/` | modèle LSTM |
 | `mlp/` | modèle MLP (notebook, modèle, scaler, prédictions) |
 | `dashboard/` | tableau de bord Streamlit |
-| `rapport/` | sources LaTeX et PDF du rapport |
 
 ## Résultats sur le jeu de test
 | Modèle | MAE (Wh) | RMSE (Wh) | R² |

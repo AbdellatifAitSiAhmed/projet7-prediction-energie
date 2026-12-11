@@ -9,7 +9,6 @@ Prédire la consommation énergétique totale du campus (Wh) sur les 10 prochain
 ## Contenu
 | Dossier | Contenu |
 |---|---|
-| `preparation_donnees/` | nettoyage, fusion, découpage train/validation/test |
 | `xgboost/` | modèle XGBoost |
 | `lstm/` | modèle LSTM |
 | `mlp/` | modèle MLP (notebook, modèle, scaler, prédictions) |
@@ -33,6 +32,5 @@ pip install -r requirements.txt
 ```
 
 ## Utilisation
-1. Télécharger le CSV (voir `data/README.md`) et le placer dans `data/`.
-2. Ouvrir le notebook du modèle voulu (Google Colab ou Jupyter).
-3. Lancer le tableau de bord : `streamlit run dashboard/app.py`.
+1. Ouvrir le notebook du modèle voulu (Google Colab ou Jupyter).
+2. Lancer le tableau de bord : `streamlit run dashboard/app.py`.

@@ -1,0 +1,15 @@
+# Données et artefacts dérivés confidentiels par défaut
+/data/
+/artifacts/
+*.csv
+*.keras
+*.h5
+*.pkl
+*.joblib
+.env
+.env.*
+*.pem
+*.key
+.ipynb_checkpoints/
+__pycache__/
+.venv/
